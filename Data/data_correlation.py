@@ -9,4 +9,4 @@ plt.figure(figsize = (12,8))
 sns.heatmap(corr,annot=True, fmt=".2f", cmap="coolwarm", cbar=True)
 
 plt.title("Correlation Metrix")
-plt.show() #shows the final diagram
+plt.show() #shows the final diagram(s)
