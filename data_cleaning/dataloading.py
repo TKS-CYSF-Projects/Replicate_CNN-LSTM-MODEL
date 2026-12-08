@@ -1,6 +1,5 @@
 import pandas as pd #loading and munipulating the data
 
-
 df = pd.read_csv("/Users/amber/PycharmProjects/Grade9CYSF+TKS_Replicate_CNN-LSTM+MODEL/bridge_dataset.csv")
 print(df.head())
 print("\n"*3)
@@ -23,5 +22,6 @@ df["time"] = df["timestamp"].dt.time
 print("\n", df.head())
 
 # cleaning the data by removing the irrelevant columns
-df.drop(["bridge_id", "sensor_id", "timestamp"], axis=1) #bridge_id and sensor_id is noise for our implementation, we no longer need timestamp as we replaced it. axis = 1 is used to tell pandas to drop the columns not rows
-print("\n", df.sample())
+df = df.drop(['bridge_id', 'sensor_id', 'timestamp'], axis=1) #bridge_id and sensor_id is noise for our implementation, we no longer need timestamp as we replaced it. axis = 1 is used to tell pandas to drop the columns not rows
+df = df.drop(["Unnamed: 0.1", "Unnamed: 0"], axis = 1)
+print(df.info())
