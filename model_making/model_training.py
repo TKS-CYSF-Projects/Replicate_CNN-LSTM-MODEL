@@ -28,6 +28,13 @@ v2_data = np.load("/Users/amber/PycharmProjects/Grade9CYSF+TKS_Replicate_CNN-LST
 X2 = v2_data["x"]
 y2 = v2_data["y"]
 
+unique, counts = np.unique(y2, return_counts=True)
+
+print("\nClass distribution:")
+
+for label, count in zip(unique, counts):
+    print(f"Class {label}: {count} samples")
+
 # convert to tensors
 X = torch.tensor(X2, dtype=torch.float32)
 y = torch.tensor(y2, dtype=torch.long)
@@ -53,7 +60,7 @@ train_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True)
 val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
 
 # ==== Model Run ====
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+device = torch.device("cuda" if torch.cuda.is_available() else "mps")
 
 # Best Params: {'cnn_channels': 32, 'lstm_hidden': 32, 'lstm_layers': 2, 'lr': 0.00017366050532753203, 'batch_size': 16}
 # Best CV Accuracy: 0.9604505037737048s
@@ -142,7 +149,7 @@ def train_with_early_stopping(model, train_loader, val_loader, device, epochs=50
               f"Train Loss: {epoch_train_loss:.4f} | Val Loss: {epoch_val_loss:.4f} | "
               f"Acc: {acc:.4f} | Prec: {prec:.4f} | Rec: {rec:.4f} | F1: {f1:.4f}")
 
-        # Early stopping check
+        #Early stopping check
         early_stopper(epoch_val_loss)
         if early_stopper.early_stop:
             print("Early stopping triggered.")
