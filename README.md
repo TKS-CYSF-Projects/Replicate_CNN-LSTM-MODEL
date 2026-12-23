@@ -1,6 +1,6 @@
 # CNN-LSTM Hybrid Model — Replication Project
 
-## 📌 Project Overview
+## Project Overview
 
 This repository documents my replication of a hybrid deep learning 
 model that combines Convolutional Neural Networks (CNNs) and Long 
@@ -13,7 +13,7 @@ model training, and performance evaluation.
 This project serves as a foundational learning experience for my 
 independent research in personalized EEG-based artificial intelligence.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the architecture and functionality of CNNs and LSTMs.
 - Explore how hybrid neural networks can process time-series data.
@@ -22,7 +22,7 @@ independent research in personalized EEG-based artificial intelligence.
 - Develop practical experience with PyTorch and deep learning.
 - Apply the knowledge gained to future independent AI research.
 
-## 🧠 Model Architecture
+## Model Architecture
 
 The model combines two complementary neural network architectures.
 
@@ -57,7 +57,7 @@ Model Prediction
     ↓
 Performance Evaluation
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - PyTorch
@@ -66,7 +66,7 @@ Performance Evaluation
 - Matplotlib
 - Seaborn
 
-## 📊 Model Evaluation
+## Model Evaluation
 
 The model's performance is evaluated using classification metrics, 
 including:
@@ -81,7 +81,7 @@ including:
 These metrics help evaluate the model's classification performance 
 and identify potential areas for improvement.
 
-## 🔬 My Contributions
+## My Contributions
 
 This project is primarily a learning-based replication of an 
 existing implementation rather than an entirely original model.
@@ -100,7 +100,7 @@ The majority of the source code was developed by the original
 creator. My modifications were primarily made to improve my 
 understanding of the implementation and its functionality.
 
-## 🚀 Connection to My Independent Research
+## Connection to My Independent Research
 
 This replication project is part of my preparation for my 
 independent research project:
@@ -121,7 +121,7 @@ Although the two projects address different problems, they
 share important machine learning principles involving feature 
 extraction and time-series analysis.
 
-## 📚 Original Sources and Acknowledgements
+## Original Sources and Acknowledgements
 
 This project was developed through the study and replication 
 of the following publicly available resources.
@@ -148,7 +148,7 @@ Special thanks to the original developer and tutorial creators
 for making their work and educational resources publicly 
 accessible.
 
-## ⚖️ License and Attribution
+## License and Attribution
 
 This repository is intended for educational and research-learning 
 purposes.
@@ -169,7 +169,7 @@ from the original creator.
 Any modifications made within this replication were primarily 
 intended to support my personal learning and understanding.
 
-## 📈 Key Learning Outcomes
+## Key Learning Outcomes
 
 Through this project, I developed a stronger understanding of:
 
@@ -180,7 +180,7 @@ Through this project, I developed a stronger understanding of:
 - Model training, testing, and evaluation.
 - Practical implementation of deep learning using PyTorch.
 
-## 🔮 Future Direction
+## Future Direction
 
 The knowledge gained from this replication will be applied 
 toward developing independent AI models for EEG-based brain 
