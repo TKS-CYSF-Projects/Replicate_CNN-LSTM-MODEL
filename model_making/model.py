@@ -74,7 +74,7 @@ class HybridModel(nn.Module):
         # x : [batch_size, seq_len, input_channels]
 
         x = x.permute(0, 2, 1)
-        x = x.cnn(x)
+        x = self.cnn(x)
         x = x.permute(0, 2, 1)
 
         lstm_out, _ = self.lstm(x)
